@@ -107,4 +107,3 @@ class IRoombaS7Card extends HTMLElement {
     const maintenance=[binStatus,this._maintenance("filter","Filtro","mdi:air-filter"),this._maintenance("brush","Cepillos","mdi:brush-variant")].join("");
     this.shadowRoot.innerHTML=`<style>
       :host{display:block;--accent:var(--primary-color,#03a9f4)}*{box-sizing:border-box}ha-card{overflow:hidden;color:var(--primary-text-color);--state:var(--secondary-text-color,#888)}ha-card[data-tone=green]{--state:var(--success-color,#43a047)}ha-card[data-tone=blue]{--state:var(--info-color,var(--accent))}ha-card[data-tone=amber]{--state:var(--warning-color,#ff9800)}ha-card[data-tone=red]{--state:var(--error-color,#db4437)}
-
