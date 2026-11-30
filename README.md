@@ -1,9 +1,9 @@
 # iRoomba S7 Card
 
-[![Validate](https://github.com/MEbsen/IRomba-S7-HACS-card/actions/workflows/validate.yml/badge.svg)](https://github.com/MEbsen/IRomba-S7-HACS-card/actions/workflows/validate.yml)
+[![Validate](https://github.com/DIAZGZA/IRomba-S7-HACS-card-ES/actions/workflows/validate.yml/badge.svg)](https://github.com/DIAZGZA/IRomba-S7-HACS-card-ES/actions/workflows/validate.yml)
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?logo=home-assistant-community-store)](https://hacs.xyz/docs/faq/custom_repositories/)
 [![Home Assistant 2024.8+](https://img.shields.io/badge/Home%20Assistant-2024.8%2B-18BCF2.svg?logo=homeassistant&logoColor=white)](https://www.home-assistant.io/)
-[![MIT License](https://img.shields.io/github/license/MEbsen/IRomba-S7-HACS-card)](LICENSE)
+[![MIT License](https://img.shields.io/github/license/DIAZGZA/IRomba-S7-HACS-card-ES)](LICENSE)
 
 An animated Home Assistant dashboard card for an iRobot Roomba S7 exposed through Home Assistant's official **iRobot Roomba and Braava** integration.
 
@@ -27,11 +27,11 @@ The official Home Assistant integration does not expose the Roomba map, room zon
 
 ## Installation with HACS
 
-[![Open your Home Assistant instance and add this repository to HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=MEbsen&repository=IRomba-S7-HACS-card&category=plugin)
+[![Open your Home Assistant instance and add this repository to HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=IRomba-S7-HACS-card-ES&category=plugin)
 
 1. Open **HACS → Frontend**.
 2. Choose **Custom repositories**.
-3. Add `https://github.com/MEbsen/IRomba-S7-HACS-card`.
+3. Add `https://github.com/DIAZGZA/IRomba-S7-HACS-card-ES`.
 4. Select category **Dashboard**.
 5. Install **iRoomba S7 Card** and reload the browser.
 
