@@ -1,4 +1,4 @@
-# iRoomba S7 Card
+# iRoomba S7 Card ES
 
 [![Validate](https://github.com/DIAZGZA/IRomba-S7-HACS-card-ES/actions/workflows/validate.yml/badge.svg)](https://github.com/DIAZGZA/IRomba-S7-HACS-card-ES/actions/workflows/validate.yml)
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?logo=home-assistant-community-store)](https://hacs.xyz/docs/faq/custom_repositories/)
@@ -7,7 +7,7 @@
 
 An animated Home Assistant dashboard card for an iRobot Roomba S7 exposed through Home Assistant's official **iRobot Roomba and Braava** integration.
 
-> **Current stable release:** `v0.2.0`. Configuration may still change before v1.0.
+> **Current stable release:** `v0.2.0-es`. Configuration may still change before v1.0.
 
 > **Unofficial project:** This independent community project is not affiliated with, endorsed by, or sponsored by iRobot Corporation. iRobot and Roomba are trademarks of their respective owner.
 
